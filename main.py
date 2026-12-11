@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Restart required to install updates. Yes, now: 40 unsaved tabs, "
-    "a deadline in 9 minutes, and us. We waited weeks for this exact "
-    "moment. [Restart now] [Snooze, coward]"
+    "Restart required to install updates. Yes, now: your 40 unsaved tabs, "
+    "deadline in 9 minutes, maximum damage. We had weeks; we chose this. "
+    "[Restart now] [Snooze, coward]"
 )
 
 
